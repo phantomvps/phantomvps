@@ -20,4 +20,8 @@
 
 - [Monero VPS](https://phantomvps.com/monero-vps?ref=github) · [No-KYC VPS](https://phantomvps.com/no-kyc-vps?ref=github) · [Bitcoin VPS](https://phantomvps.com/bitcoin-vps?ref=github) · [Crypto dedicated servers](https://phantomvps.com/crypto-dedicated-servers?ref=github)
 
+### Find us elsewhere
+
+[Monerica](https://monerica.com/site/phantomvps) · [NotKYC](https://notkyc.com/links/phantomvps/) · [xmr.club](https://xmr.club/hosting/phantomvps) · [Cryptwerk](https://cryptwerk.com/company/phantomvps/) · [Agorist Market](https://agorist.market/listings/phantomvps) · [Trustpilot](https://www.trustpilot.com/review/phantomvps.com) · [dev.to](https://dev.to/phantomvps) · [Blog](https://phantomvps.github.io/) · [Reddit](https://www.reddit.com/user/phantomvps) · [Bitcointalk](https://bitcointalk.org/index.php?topic=5601365.0) · [Full list](https://phantomvps.com/elsewhere?ref=github)
+
 Support: support@phantomvps.com
